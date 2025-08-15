@@ -1,2 +1,5 @@
-# Instagram
-Created  a project having instagram features , which includes creating post with caption , editing caption and deleting post using RESTful APIs.
+# INTRODUCTION
+This project includes instagram features of creating post and caption, editing caption and deleting post.
+
+# FEATURES
+used RESTful APIs, JavaScript , HTML5 , and CSS.

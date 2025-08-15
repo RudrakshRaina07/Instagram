@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="/style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <h1 class="heading">Instagram</h1>
+    <%for(post of posts){%>
+        <div class="username">
+            <h2>@<%=post.username%></h2>
+        </div>
+        <div>
+            <img src="<%=post.img%>" class="image" />
+            <p><b><%=post.username%></b> <%=post.caption%></p>
+            <a href="http://localhost:8080/posts/<%=post.id%>">See in detail</a>
+            <a href="http://localhost:8080/posts/<%=post.id%>/edit">Edit Caption</a>
+        </div>
+        <form method="post" action="/posts/<%=post.id%>?_method=DELETE">
+            <button>Delete Post</button>
+        </form>
+        <%}%>
+        <br>
+        <br>
+        <a href="http://localhost:8080/posts/new">Create a new post</a>
+</body>
+
+</html>
